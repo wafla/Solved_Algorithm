@@ -21,7 +21,6 @@
 #define LINF 9223372036854775807
 #define MOD 998244353
 #define ll long long
-#define int long long
 #define pi pair<int, int>
 #define ti tuple<int, int, int>
 #define T pair<int, pi>
